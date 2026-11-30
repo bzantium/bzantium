@@ -1,5 +1,6 @@
-# Refresh the "Latest posts" list in README.md from the blog's RSS feed.
-name: Latest blog posts
+# Refresh the "Latest posts" and "Talks" lists in README.md from the blog:
+# posts from its RSS feed, talks from its _data/talks.yml.
+name: Latest posts and talks
 
 on:
   schedule:
@@ -21,6 +22,16 @@ jobs:
           max_post_count: 3
           template: "- [$title]($url) | $date$newline"
           date_format: "mmm yyyy"
-          commit_message: "Update latest blog posts"
-          committer_username: "github-actions[bot]"
-          committer_email: "41898282+github-actions[bot]@users.noreply.github.com"
+          tag_post_pre_newline: true
+          skip_commit: true
+      - name: Update talks
+        run: |
+          python3 -m pip install --quiet pyyaml
+          python3 .github/scripts/update_talks.py
+      - name: Commit changes
+        run: |
+          if git diff --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update latest posts and talks"
+          git push
