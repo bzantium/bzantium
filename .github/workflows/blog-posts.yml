@@ -24,10 +24,13 @@ jobs:
           date_format: "mmm yyyy"
           tag_post_pre_newline: true
           skip_commit: true
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: "3.12"
       - name: Update talks
         run: |
-          python3 -m pip install --quiet pyyaml
-          python3 .github/scripts/update_talks.py
+          python -m pip install --quiet pyyaml
+          python .github/scripts/update_talks.py
       - name: Commit changes (or keep the schedule alive)
         run: |
           git config user.name "github-actions[bot]"
