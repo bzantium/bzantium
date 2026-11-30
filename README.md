@@ -17,8 +17,9 @@ Previously, I built the [Kanana](https://huggingface.co/kakaocorp) LLMs at Kakao
 - [The Research Stack Is Becoming Everyone's Stack](https://bzantium.github.io/posts/google-io-connect-china-2025/) | Aug 2025
 <!-- BLOG-POST-LIST:END -->
 
-#### Upcoming talk
+#### Talks
 
-- **Building a Jev-style Model with Gemma and Tunix** | DevFest Surabaya 2026, Dec 12
+- **Building a Jev-style Model with Gemma and Tunix** | DevFest Surabaya 2026
+- **AI Hypercomputer: Resilient AI infrastructure at scale** | Google Cloud Next 2026
 
 [Website](https://bzantium.github.io) | [Projects](https://bzantium.github.io/projects/) | [Talks](https://bzantium.github.io/talks/) | [Google Scholar](https://scholar.google.com/citations?user=MHNVvuUAAAAJ) | [LinkedIn](https://www.linkedin.com/in/minhoryu/)
