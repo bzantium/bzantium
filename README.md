@@ -15,6 +15,7 @@ Previously, I built the [Kanana](https://huggingface.co/kakaocorp) LLMs at Kakao
 <!-- BLOG-POST-LIST:START -->
 - [The Bottleneck Wasn’t the Experts](https://bzantium.github.io/posts/gemma4-moe-tpu/) | Nov 2026
 - [The Research Stack Is Becoming Everyone’s Stack: Notes from Google I/O Connect China 2025](https://bzantium.github.io/posts/google-io-connect-china-2025/) | Aug 2025
+
 <!-- BLOG-POST-LIST:END -->
 
 #### Talks
