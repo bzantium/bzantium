@@ -26,5 +26,3 @@ Previously, I built the [Kanana](https://huggingface.co/kakaocorp) LLMs at Kakao
 - [AI Hypercomputer: Resilient AI infrastructure at scale](https://youtu.be/cvpasuzUB0Q?t=941) | Google Cloud Next 2026
 - [Contributing to the JAX Ecosystem](https://www.youtube.com/watch?v=eEteyAjfaJs) | 2025 JAX & OpenXLA Fall DevLabs
 <!-- TALKS-LIST:END -->
-
-[Website](https://bzantium.github.io) | [Projects](https://bzantium.github.io/projects/) | [Talks](https://bzantium.github.io/talks/) | [Google Scholar](https://scholar.google.com/citations?user=MHNVvuUAAAAJ)
