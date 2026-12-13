@@ -22,8 +22,7 @@ Previously, I built the [Kanana](https://huggingface.co/kakaocorp) LLMs at Kakao
 #### Talks
 
 <!-- TALKS-LIST:START -->
-- **Upcoming:** [Building a Jev-style Model with Gemma and Tunix](https://github.com/bzantium/gemmajev#talk) | DevFest Surabaya 2026, Dec 12
+- [Building a Jev-style Model with Gemma and Tunix](https://github.com/bzantium/gemmajev#talk) | DevFest Surabaya 2026
 - [You Only Train Once: Building Kanana SLMs More Efficiently](https://if.kakao.com/2026/session?sessionId=91) | if(kakao) 2026
 - [AI Hypercomputer: Resilient AI infrastructure at scale](https://youtu.be/cvpasuzUB0Q?t=941) | Google Cloud Next 2026
-- [Contributing to the JAX Ecosystem](https://www.youtube.com/watch?v=eEteyAjfaJs) | 2025 JAX & OpenXLA Fall DevLabs
 <!-- TALKS-LIST:END -->
