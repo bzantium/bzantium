@@ -13,9 +13,9 @@ Previously, I built the [Kanana](https://huggingface.co/kakaocorp) LLMs at Kakao
 #### Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Poor Man’s Agentic RL: Gemma 4 on One 16 GB TPU Chip](https://bzantium.github.io/posts/agentic-rl-v5e/) | Dec 2026
 - [A Gigapixel Day in Seoul, Painted with Nano Banana 3](https://bzantium.github.io/posts/seoul-nano-banana-3/) | Dec 2026
 - [A Steadier, Cheaper Judge: Gemini Decision 1 on Human Preference Pairs](https://bzantium.github.io/posts/gemini-decision-judge/) | Dec 2026
-- [Same Math, Different Programs: JAX and TorchTPU on a TPU](https://bzantium.github.io/posts/jax-vs-torchtpu/) | Dec 2026
 
 <!-- BLOG-POST-LIST:END -->
 
