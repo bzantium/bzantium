@@ -13,16 +13,16 @@ Previously, I built the [Kanana](https://huggingface.co/kakaocorp) LLMs at Kakao
 #### Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [A Second Pair of Eyes for Egocentric Labels: Gemini Decision 2 on NVIDIA Human-1M](https://bzantium.github.io/posts/gemini-decision-2-label-review/) | Dec 2026
 - [MXFP4 vs NVFP4: The Scale Is the Format](https://bzantium.github.io/posts/gemma4-4bit-formats/) | Dec 2026
 - [Poor Man’s Agentic RL: Gemma 4 on One 16 GB TPU Chip](https://bzantium.github.io/posts/agentic-rl-v5e/) | Dec 2026
-- [A Gigapixel Day in Seoul, Painted with Nano Banana 3](https://bzantium.github.io/posts/seoul-nano-banana-3/) | Dec 2026
 
 <!-- BLOG-POST-LIST:END -->
 
 #### Talks
 
 <!-- TALKS-LIST:START -->
-- [Building a Jev-style Model with Gemma and Tunix](https://github.com/bzantium/gemmajev#talk) | DevFest Surabaya 2026
+- [Building a Jev-style Model with Gemma and Tunix](https://docs.google.com/presentation/d/11pkCUXTNRtzHrBkSRiqQaSB58mF-ZP8e_hJV_Pm-llo/edit?usp=sharing) | DevFest Surabaya 2026
 - [You Only Train Once: Building Kanana SLMs More Efficiently](https://if.kakao.com/2026/session?sessionId=91) | if(kakao) 2026
 - [AI Hypercomputer: Resilient AI infrastructure at scale](https://youtu.be/cvpasuzUB0Q?t=941) | Google Cloud Next 2026
 <!-- TALKS-LIST:END -->
