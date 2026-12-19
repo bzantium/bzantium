@@ -13,9 +13,9 @@ Previously, I built the [Kanana](https://huggingface.co/kakaocorp) LLMs at Kakao
 #### Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [A Few Loud Channels: Why Rotation Alone Isn’t Enough for 4-bit Gemma 4](https://bzantium.github.io/posts/gemma4-4bit-outliers-rotation/) | Dec 2026
 - [Twelve Edits of Christmas: An Album Made with Lyria 4](https://bzantium.github.io/posts/lyria4-christmas-album/) | Dec 2026
 - [A Second Pair of Eyes for Egocentric Labels: Gemini Decision 2 on NVIDIA Human-1M](https://bzantium.github.io/posts/gemini-decision-2-label-review/) | Dec 2026
-- [MXFP4 vs NVFP4: The Scale Is the Format](https://bzantium.github.io/posts/gemma4-4bit-formats/) | Dec 2026
 
 <!-- BLOG-POST-LIST:END -->
 
