@@ -13,9 +13,9 @@ Previously, I built the [Kanana](https://huggingface.co/kakaocorp) LLMs at Kakao
 #### Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Google’s PARDIG Beats NASA’s IMERG at Spotting Korean Landslides](https://bzantium.github.io/posts/korea-landslide-hazard/) | Dec 2026
 - [Slower Than int8: Making 4-bit Gemma 4 Pay Off on TPU v5e](https://bzantium.github.io/posts/gemma4-int4-decode-kernel/) | Dec 2026
 - [A Few Loud Channels: Why Rotation Alone Isn’t Enough for 4-bit Gemma 4](https://bzantium.github.io/posts/gemma4-4bit-outliers-rotation/) | Dec 2026
-- [Twelve Edits of Christmas: An Album Made with Lyria 4](https://bzantium.github.io/posts/lyria4-christmas-album/) | Dec 2026
 
 <!-- BLOG-POST-LIST:END -->
 
