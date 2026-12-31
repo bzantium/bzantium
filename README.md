@@ -13,9 +13,9 @@ Previously, I built the [Kanana](https://huggingface.co/kakaocorp) LLMs at Kakao
 #### Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [RL Made Gemma 4 a Gadget Specialist, Not Yet a Physicist](https://bzantium.github.io/posts/gemma4-gadget-grpo/) | Dec 2026
 - [How Well Does Google’s AI Rain Map See Korean Rain?](https://bzantium.github.io/posts/korea-rain-maps/) | Dec 2026
 - [Google’s PARDIG Beats NASA’s IMERG at Spotting Korean Landslides](https://bzantium.github.io/posts/korea-landslide-hazard/) | Dec 2026
-- [Slower Than int8: Making 4-bit Gemma 4 Pay Off on TPU v5e](https://bzantium.github.io/posts/gemma4-int4-decode-kernel/) | Dec 2026
 
 <!-- BLOG-POST-LIST:END -->
 
